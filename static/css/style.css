@@ -1,0 +1,56 @@
+body {
+    background-color: #FFF9F9; /* Soft Blush White */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 16px;
+    color: #3A2E2E; /* Deep Warm Charcoal */
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: #3A2E2E; /* Deep Warm Charcoal */
+    color: #F4C4C2; /* Soft Rose Tint */
+    padding: 10px;
+}
+
+nav a {
+    color: #F4C4C2; /* Soft Rose Tint */
+    text-decoration: none;
+    margin-right: 12px;
+}
+
+nav a:hover {
+    color: #E8A5A2; /* Logo Blush Pink */
+    text-decoration: underline;
+}
+
+header {
+    padding: 12px;
+    background: #F6DCDA; /* Pale Blush Pink */
+    text-align: center;
+    color: #3A2E2E; /* Deep Warm Charcoal */
+    border-bottom: 2px solid #E8A5A2;
+}
+
+header img {
+    width: 80px;
+    height: auto; /* Maintain aspect ratio */
+}
+
+main {
+    padding: 20px;
+}
+
+button {
+    background-color: #C97A77; /* Deeper Rose Accent */
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+button:hover {
+    background-color: #E8A5A2; /* Logo Blush Pink */
+    color: #3A2E2E;
+}
